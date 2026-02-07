@@ -1,0 +1,16 @@
+
+> portfolio@0.1.0 lint
+> eslint
+
+
+D:\DatingApp\MHSGanesh_Portfolio\portfolio\components\sections\Hero.tsx
+  7:10  warning  'fadeUp' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\DatingApp\MHSGanesh_Portfolio\portfolio\components\sections\Skills.tsx
+  37:74  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\DatingApp\MHSGanesh_Portfolio\portfolio\postcss.config.mjs
+  1:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 3 problems (1 error, 2 warnings)
+
